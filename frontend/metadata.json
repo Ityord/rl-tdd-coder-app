@@ -1,0 +1,5 @@
+{
+  "name": "RL-TDD Coder",
+  "description": "An AI-powered application that uses a simulated Reinforcement Learning and Test-Driven Development (RL-TDD) approach to generate, test, and refine code solutions for programming problems.",
+  "requestFramePermissions": []
+}
